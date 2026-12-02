@@ -1,0 +1,9 @@
+# Python 3.8 or newer is required.
+# Install everything with:  pip install -r requirements.txt
+
+matplotlib>=3.5
+# Used to draw the final bar chart (T7)
+
+networkx>=2.8
+# Used ONLY in check_counts.py to double-check our own triad counts.
+# None of our counting, classifying, shuffling or Z-score code uses it.
