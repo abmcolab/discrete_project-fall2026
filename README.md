@@ -22,8 +22,8 @@ Pair number: 1928 mod 190 = 28, which is (i, j) = (1, 11) \
 Department A: 4 (top-20[1])\
 Department B: 13 (top-20[11])\
 Number of random networks: 20 + (1928 mod 31) = 26\
-Swap attempts per random network: (5 + (1928 mod 6)) x no. of edges = 7 x edges\ 
-Random seed: 1928\
+Swap attempts per random network: (5 + (1928 mod 6)) x no. of edges = 7 x edges \ 
+Random seed: 1928 \
 
 ## How to run
 
