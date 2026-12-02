@@ -1,0 +1,9 @@
+R = 1017 + 0911 = 1928
+pair number = 1928 % 190 = 28 
+department pair: (1,11)
+    Department A = top - 20[1]
+    Department B = top - 20[11]
+No. of Random networks = 20 + (1928 % 31) = 26
+swap attempts per random network = (5 + (1928 % 6)) * (no. of edges) = 7 * edges       
+Random seed = 1928
+
