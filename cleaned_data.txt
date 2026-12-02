@@ -1,0 +1,30 @@
+Nodes with department labels: 1005
+Edges after cleaning: 24929
+
+=== PARAMETERS (R = 1928) ===
+Top-20 departments (index: dept ID, internal edges):
+   0: dept 14  (1506 edges)
+   1: dept 4  (1167 edges)
+   2: dept 7  (679 edges)
+   3: dept 21  (601 edges)
+   4: dept 1  (502 edges)
+   5: dept 10  (472 edges)
+   6: dept 17  (441 edges)
+   7: dept 0  (426 edges)
+   8: dept 15  (357 edges)
+   9: dept 11  (339 edges)
+  10: dept 19  (306 edges)
+  11: dept 13  (279 edges)
+  12: dept 16  (236 edges)
+  13: dept 36  (208 edges)
+  14: dept 5  (147 edges)
+  15: dept 9  (146 edges)
+  16: dept 8  (134 edges)
+  17: dept 22  (118 edges)
+  18: dept 37  (99 edges)
+  19: dept 20  (70 edges)
+Pair number: 28 -> (i, j) = (1, 11)
+Department A: 4 | Department B: 13
+Number of random networks: 26
+Swap attempts per network: 7 x number of edges
+Seed: 1928
