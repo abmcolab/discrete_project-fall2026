@@ -3,7 +3,7 @@
 CS1005 Discrete Structures @Fall 2026, Course Project
 
 ## Group members
-Member 1: Abdullah Bin Mohsin | 25i-1017 | CS-B 
+Member 1: Abdullah Bin Mohsin | 25i-1017 | CS-B \
 Member 2 (Group Leader): Ayan Rafiq | 25i-0911 | CS-B 
 
 ## Youtube link: 
