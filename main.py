@@ -66,6 +66,8 @@ def main():
     # T2: Build induced subgraphs for Dept 4 and Dept 13
     edgesA, nodesA = subgraph(edges, node_dept, deptA)
     edgesB, nodesB = subgraph(edges, node_dept, deptB)
+    edgesA.sort()
+    edgesB.sort()
 
     print("=== T2: DEPARTMENT SUBGRAPHS ===")
     print(f"Dept {deptA}: {len(nodesA)} nodes, {len(edgesA)} edges")
